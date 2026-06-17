@@ -245,4 +245,18 @@ footer{
     padding:30px;
   }
 
+.up{
+color:#00ff88;
+font-weight:bold;
+}
+
+.down{
+color:#ff5555;
+font-weight:bold;
+}
+
+.stable{
+color:#aaaaaa;
+font-weight:bold;
+
 }
